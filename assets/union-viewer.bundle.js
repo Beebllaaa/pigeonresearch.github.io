@@ -19610,7 +19610,7 @@ void main() {
         c.classList.toggle("active", c === b);
         c.setAttribute("aria-pressed", c === b ? "true" : "false");
       });
-      fallback.style.filter = b.dataset.mode === "base" ? "none" : b.dataset.mode === "attention" ? "saturate(1.3) hue-rotate(38deg) contrast(1.06)" : "saturate(1.65) hue-rotate(38deg) contrast(1.06)";
+      fallback.style.filter = b.dataset.mode === "base" ? "none" : b.dataset.mode === "attention" ? "saturate(1.15) hue-rotate(38deg) contrast(1.06)" : "saturate(1.65) hue-rotate(38deg) contrast(1.06)";
       document.getElementById("eyebrow").textContent = colors[b.dataset.mode][0];
       document.getElementById("desc").textContent = colors[b.dataset.mode][1];
       document.getElementById("noteTitle").textContent = b.dataset.mode === "attention" ? "Research clues" : "Explore this space";
